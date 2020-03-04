@@ -1,6 +1,8 @@
 ## Welcome to the Study Buddy wiki!
 
-We are planning to create a Web-based application called Study Buddy where students can find partners to study, do assignments/projects together.
+We are planning to create a Web-based application called Study Buddy where students can find partners to study, do assignments/projects together. 
+
+> This idea was inspired by the class activity performed for the course **CSCI 5839: User-Centered Design and Development**.
 
 ## Team Members:
 
@@ -14,3 +16,7 @@ We are planning to create a Web-based application called Study Buddy where stude
 ## GitHub Repository:
 
 [The Study Buddy App](https://github.com/shettyneethi/studyBuddy)
+
+## Figma Prototype:
+
+[Study Buddy Prototype](https://www.figma.com/proto/eRrLCWQASAmUbjoFheQSye/Study-Buddy-App?node-id=1%3A2&scaling=min-zoom)
