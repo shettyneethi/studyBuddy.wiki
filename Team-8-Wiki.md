@@ -20,3 +20,7 @@ We are planning to create a Web-based application called Study Buddy where stude
 ## Figma Prototype:
 
 [Study Buddy Prototype](https://www.figma.com/proto/eRrLCWQASAmUbjoFheQSye/Study-Buddy-App?node-id=1%3A2&scaling=min-zoom)
+
+## Project charts:
+
+https://www.pivotaltracker.com/reports/v2/projects/2437026/overview?selected_tab=trends
