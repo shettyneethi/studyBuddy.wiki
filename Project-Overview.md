@@ -28,7 +28,11 @@ We are deploying our application on Google App Engine. NodeJS and Flask are depl
 
 We decided to use MongoDB as most of us were familiar with it. Usage of MongoDB Atlas was a choice we made over MongoDB because we can avoid all the work and time spent on setting up the environment for MongoDB locally as well as for the deployment. Since GCP gives access to most of its features with a free 300$ credit, we chose to use it as our production environment. We chose to use React as our frontend framework as ours is more or less a single page application and React provides components that can be used to build a dynamic interface. Jenkins was chosen because of its extensive plugins and ease of use.
 
-A user can sign up and sign in to the application. When a user finishes signing up, his credentials will be stored in the MongoDB database. The user is also allowed to log in using their Google account. On successful logging, the user will be landing on the homepage. Once a user creates a post, it will be sent to Kafka where notifications API, My requests API, Mongo Atlas API consume this information and update the homepage accordingly. The Owner of a post can choose buddies who are interested in his/her post and click the “Done” button which will result in the deletion of the post and update MongoDB, rendering posts accordingly on the homepage
+A user can sign up and sign in to the application. When a user finishes signing up, his credentials will be stored in the MongoDB database. The user is also allowed to log in using their Google account. On successful logging, the user will be landing on the homepage. Once a user creates a post, it will be sent to Kafka where notifications API, My requests API, Mongo Atlas API consume this information and update the homepage accordingly. The Owner of a post can choose buddies who are interested in his/her post and click the “Done” button which will result in the deletion of the post and update MongoDB, rendering posts accordingly on the homepage.
+
+##### Architecture Diagram:
+
+[![Architecture-Diagram-Foundations-of-SE.png](https://i.postimg.cc/K8D3X7M6/Architecture-Diagram-Foundations-of-SE.png)](https://postimg.cc/LJh8L1vD)
 
 #### What processes are you using to coordinate your team?
 
