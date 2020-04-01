@@ -1,3 +1,4 @@
+# Team 8 Wiki
 ## Welcome to the Study Buddy wiki!
 
 We are planning to create a Web-based application called Study Buddy where students can find partners to study, do assignments/projects together. 
