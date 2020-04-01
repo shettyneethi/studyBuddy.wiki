@@ -28,3 +28,6 @@ https://www.pivotaltracker.com/reports/v2/projects/2437026/overview?selected_tab
 
 ## Iteration Planning
 https://github.com/shettyneethi/studyBuddy/wiki/Iteration-Planning
+
+## Project Overview
+https://github.com/shettyneethi/studyBuddy/wiki/Project-Overview
