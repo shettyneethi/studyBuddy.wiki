@@ -6,7 +6,7 @@ Actual Velocity - 9 points
 
 Stories Completed - 7
 
-
+[![Iteration 2 - Burndown Chart](https://i.postimg.cc/hPC5h22b/Screen-Shot-2020-03-31-at-6-44-43-PM.png)](https://postimg.cc/nCDkPGbC)
 
 #### Iteration 3
 
@@ -16,7 +16,7 @@ Actual Velocity - 9 points
 
 Stories Completed - 6
 
-
+[![Iteration 3 - Burndown Chart](https://i.postimg.cc/rs1f8JKW/Screen-Shot-2020-03-31-at-6-48-00-PM.png)](https://postimg.cc/V0NqgX9L)
 
 #### Iteration 4
 
