@@ -25,3 +25,6 @@ We are planning to create a Web-based application called Study Buddy where stude
 ## Project charts:
 
 https://www.pivotaltracker.com/reports/v2/projects/2437026/overview?selected_tab=trends
+
+## Iteration Planning
+https://github.com/shettyneethi/studyBuddy/wiki/Iteration-Planning
