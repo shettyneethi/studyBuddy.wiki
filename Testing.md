@@ -21,3 +21,9 @@ Build is successful if all the tests are passed in Jenkins
 8. Test /api/signup - Successful signup - If there is no entry in the database matching the details provided, signup succeeds.
 
 9. Test /api/signup - Failure to signup - Tested if DB already has user entry with given username/mail, there is a failure to signup with the corresponding error message.
+
+Charts as of April 7, 2020
+
+![Imgur](https://i.imgur.com/Ut56FTw.png)
+![Imgur](https://i.imgur.com/GV0PX3c.png)
+![Imgur](https://i.imgur.com/GV0PX3c.png)
