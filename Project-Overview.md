@@ -44,3 +44,15 @@ There are main processes we are using for coordination between the team-
 #### How is work distributed across the team? Who is doing what for each iteration?
 
 Work is usually distributed during the start of each iteration using consensus. The stories are divided irrespective of front-end/backend division so that everyone can have their fair share of experience on each side of the development. 
+
+#### Updates since previous iterations:
+- Added more features to the home pages
+  - Add posts to homepage (Having issues with EventStream on Google AppEngine, currently debugging this)
+  - Login functionality is working (Integrating into app)
+  - User Profile page is retrieving from backend (Working on CUD now) 
+ 
+#### Next iteration:
+  - Design
+  - Focus on integration
+  - Fix integration issues
+
