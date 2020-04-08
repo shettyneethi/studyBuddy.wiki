@@ -2,17 +2,6 @@
 
 Build is successful if all the tests are passed in Jenkins. To get access to Jenkins hosted at https://34.71.199.201/ contact yasa0041@colorado.edu
 
-Updates since previous iterations:
-- Added more features to the home pages
-  - Add posts to homepage (Having issues with EventStream on Google AppEngine, currently debugging this)
-  - Login functionality is working (Integrating into app)
-  - User Profile page is retrieving from backend (Working on CUD now) 
- 
-Next iteration:
-  - Design
-  - Focus on integration
-  - Fix integration issues
-
 #### Tests passed:
 
 1. Test /posts API - Tested if this API endpoint is accessible and returns expected data
