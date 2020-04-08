@@ -27,6 +27,8 @@ Build is successful if all the tests are passed in Jenkins. To get access to Jen
 11. Test /api/profile - failed profile creation - Tested if this API endpoint returns response data with status code 404 for invalid profile data
 
 12. Test /api/profile - successful profile return - Tested if this API endpoint returns response data with status code 200 for a successful profile return
+
+
 Charts as of April 7, 2020
 
 ![Imgur](https://i.imgur.com/Ut56FTw.png)
