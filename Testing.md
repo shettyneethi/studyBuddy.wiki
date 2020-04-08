@@ -14,3 +14,10 @@ Build is successful if all the tests are passed in Jenkins
 
 5. Test Kafka producer - Assuming there is a topic in Kafka, we mocked Kafka’s producer.send method and tested if the “newly created posts” data is being successfully sent to Kafka
 
+6. Test /api/login - Successful login - Tested if DB already has entry with given credential, Api returns success.
+
+7. Test /api/login - login Failure - If there is no entry in the database matching the credentials, login fails.
+
+8.Test /api/signup - Successful signup - If there is no entry in the database matching the details provided, signup succeeds.
+
+9 Test /api/signup - Failure to signup - Tested if DB already has user entry with given username/mail, there is a failure to signup with the corresponding error message.
