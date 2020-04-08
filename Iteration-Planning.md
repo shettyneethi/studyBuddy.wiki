@@ -4,7 +4,7 @@ Planned Velocity - 10 points
 
 Actual Velocity - 9 points
 
-Stories Completed - 7
+Stories Completed - 7 stories
 
 [![Iteration 2 - Burndown Chart](https://i.postimg.cc/hPC5h22b/Screen-Shot-2020-03-31-at-6-44-43-PM.png)](https://postimg.cc/nCDkPGbC)
 
@@ -14,7 +14,7 @@ Planned Velocity - 9 points
 
 Actual Velocity - 9 points
 
-Stories Completed - 6
+Stories Completed - 6 stories
 
 [![Iteration 3 - Burndown Chart](https://i.postimg.cc/rs1f8JKW/Screen-Shot-2020-03-31-at-6-48-00-PM.png)](https://postimg.cc/V0NqgX9L)
 
@@ -22,10 +22,11 @@ Stories Completed - 6
 
 Planned Velocity - 9 points
 
-Actual Velocity - 
+Actual Velocity - 7 points
 
-Stories Completed -
+Stories Completed - 7 stories
 
+[![Iteration 4 - Burndown Chart](https://i.postimg.cc/jqzfYr5Z/Screen-Shot-2020-04-07-at-9-26-59-PM.png)](https://postimg.cc/xq18LhLz)
 
 
 #### Number of estimated iterations to complete the project
