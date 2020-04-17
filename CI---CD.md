@@ -12,7 +12,8 @@ For deployment
 
 ```bash
 #!/bin/bash
-echo "Killing consumer"
+source env/bin/activate
+echo "Killing consumer process"
 pkill -f consumer
 echo "starting consumer deployment"
 cd ..
@@ -20,7 +21,7 @@ cd ..
 export BUILD_ID=dontKillMe 
 nohup python3 utility/consumer.py > ~/consumer.log 2>&1 &
 ls
-echo "Process id of consumer: `pgrep -f consumer`"
+echo "Process id of deployed consumer: `pgrep -f consumer`"
 echo "Consumer logs in /home/jenkins/consumer.log"
 ```
 
