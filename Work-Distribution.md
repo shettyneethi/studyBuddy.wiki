@@ -1,6 +1,11 @@
-User profile - Nishank
-Search, Kafka infrastructure and message passing, Jenkins (CI/CD) & monitoring - Yash
-Signup, Login, sessions, contact people, myRequest - Neethi and Priyanka
-Create posts, interests, handle news feed updates - Reshma and Rishitha
+Work is distributed based on the features in our app:
+
+User profile - Nishank Sharma <br>
+
+Search, Kafka infrastructure and message passing, Jenkins (CI/CD) & monitoring - Yash Sapra <br> 
+
+Signup, Login, sessions, contact people, myRequest - Neethi Shetty and Priyanka Sundaram <br>
+
+Create posts, interests, handle news feed updates - Reshma Morampudi and Bhavani Rishitha Ravipati <br> 
 
 Testing for each feature is also handled by the one who developed it. 
