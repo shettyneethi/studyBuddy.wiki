@@ -32,7 +32,7 @@ A user can sign up and sign in to the application. When a user finishes signing 
 
 ##### Architecture Diagram:
 
-![Architecture-Diagram-Foundations-of-SE.png](https://docs.google.com/drawings/d/e/2PACX-1vTI-MGo9rBDeFYNIHpEivLXHsiAcnCo0UEJ2HwZcL_L5GZfP7M2kaeEXLcl-LLbXhmlIhgy0OUabz_0/pub?w=1150&h=730)
+[Study Buddy Architecture](https://www.lucidchart.com/invitations/accept/e678268b-2e39-4ab2-a3ad-f118af280726)
 
 #### What processes are you using to coordinate your team?
 
