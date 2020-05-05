@@ -28,6 +28,12 @@ Build is successful if all the tests are passed in Jenkins. To get access to Jen
 
 12. Test /api/profile - successful profile return - Tested if this API endpoint returns response data with status code 200 for a successful profile return
 
+13. Test state property of "HomePage" which holds posts - Mocked fetch request
+
+14. Test if HomePage renders posts -
+
+15. Test request modal's toggle functionality - 
+
 
 
 Charts as of April 7, 2020
@@ -35,3 +41,9 @@ Charts as of April 7, 2020
 ![Imgur](https://i.imgur.com/Ut56FTw.png)
 ![Imgur](https://i.imgur.com/GV0PX3c.png)
 ![Imgur](https://i.imgur.com/GV0PX3c.png)
+
+
+### Integration tests:
+
+### Acceptance tests:
+
