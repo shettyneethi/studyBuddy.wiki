@@ -38,14 +38,6 @@ Build is successful if all the tests are passed in Jenkins. To get access to Jen
 
 15. Tested the toggling functionality of the request modal in HomePage Component
 
- 
-
-
-
-15. Test request modal's toggle functionality - 
-
-
-
 Charts as of April 7, 2020
 
 ![Imgur](https://i.imgur.com/Ut56FTw.png)
