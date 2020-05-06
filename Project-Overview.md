@@ -19,7 +19,7 @@ The design decisions that we made for this project can be found [here](https://g
 
 #### Architecture Diagram:
 
-[![Study-buddy-architecture.png](https://i.postimg.cc/9QtY61gz/Study-buddy-architecture.png)](https://postimg.cc/v4Tn97sd)
+[![Study-buddy-architecture-1.png](https://i.postimg.cc/QNY8YgJD/Study-buddy-architecture-1.png)](https://postimg.cc/LhfFn1WQ)
 
 #### What processes are you using to coordinate your team?
 
