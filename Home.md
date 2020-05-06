@@ -14,20 +14,16 @@ We are planning to create a Web-based application called Study Buddy where stude
 5. Neethi Shetty
 6. Priyanka Sundaram
 
-## GitHub Repository:
+### [The Study Buddy App - GitHub Repo](https://github.com/shettyneethi/studyBuddy)
 
-[The Study Buddy App](https://github.com/shettyneethi/studyBuddy)
+### [Study Buddy Figma Prototype](https://www.figma.com/proto/eRrLCWQASAmUbjoFheQSye/Study-Buddy-App?node-id=1%3A2&scaling=min-zoom)
 
-## Figma Prototype:
+### [Project Charts](https://www.pivotaltracker.com/reports/v2/projects/2437026/overview?selected_tab=trends)
 
-[Study Buddy Prototype](https://www.figma.com/proto/eRrLCWQASAmUbjoFheQSye/Study-Buddy-App?node-id=1%3A2&scaling=min-zoom)
+### [Iteration Planning](https://github.com/shettyneethi/studyBuddy/wiki/Iteration-Planning)
 
-## Project charts:
+### [Project Overview](https://github.com/shettyneethi/studyBuddy/wiki/Project-Overview)
 
-https://www.pivotaltracker.com/reports/v2/projects/2437026/overview?selected_tab=trends
+### [Project Rubric](https://github.com/shettyneethi/studyBuddy/wiki/Project-Rubric)
 
-## Iteration Planning
-https://github.com/shettyneethi/studyBuddy/wiki/Iteration-Planning
-
-## Project Overview
-https://github.com/shettyneethi/studyBuddy/wiki/Project-Overview
+### [Production link](https://studybuddy-5828.appspot.com/)
