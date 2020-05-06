@@ -49,20 +49,3 @@ Stories Completed - 10 stories
 [![Iteration 6 - Burndown Chart](https://i.postimg.cc/6psVsfWP/Screen-Shot-2020-05-05-at-10-52-35-PM.png)](https://postimg.cc/bsTSkb20)
 
 
-#### Number of estimated iterations to complete the project
-
-
-Number of stories in currently in backlog - 13
-
-
-Iteration 2 Stories Completed - 7
-
-Iteration 3 Stories Completed - 6
-
-
-Average stories completed per iteration - 6.5
-
-
-**Estimated number of iterations - 3**
-
-
