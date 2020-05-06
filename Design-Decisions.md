@@ -1,11 +1,13 @@
-GCP - Free credits and GAE 
+Below are the design decisions that we made for our project:
 
-MongoDB Atlas - Cloud Cluster, Web UI, ease of setup
+* **GCP** - Free credits and GAE 
 
-React -  Component based UI
+* **MongoDB Atlas** - We decided to use MongoDB because our posts won't confine to a single schema. It was easier to use Mongo and iterate than to design with a SQL database. Also, MongoDB Atlas was a choice we made over MongoDB because we can avoid all the work and time spent on setting up the environment for MongoDB locally as well as for the deployment.
 
-Flask - Easy to setUp API routes
+* **React** -  We chose to use React in our project as it is easy to develop a component-based application that can be used to build a dynamic interface.
 
-Jenkins - Flexible, powerful, easy to deploy
+* **Flask** - Easy to setUp API routes and previous experience with Flask.
 
-Kafka - Easy to use, scalable, reliable, easy to deploy
+* **Jenkins** - Flexible, powerful, easy to deploy.
+
+* **Kafka** - Easy to use, scalable, reliable, easy to deploy. In our app, we have two different Kafka subscribers. The first one indexes the post to make it searchable. A second subscriber creates notifications when a new post is created.
