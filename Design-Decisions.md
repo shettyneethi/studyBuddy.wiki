@@ -10,4 +10,4 @@ Below are the design decisions that we made for our project:
 
 * **Jenkins** - Flexible, powerful, easy to deploy.
 
-* **Kafka** - Easy to use, scalable, reliable, easy to deploy. In our app, we have two different Kafka subscribers. The first one indexes the post to make it searchable. A second subscriber creates notifications when a new post is created.
+* **Kafka** - Easy to use, scalable, reliable, easy to deploy. Its purpose is to queue up the real time events. In our case, it is the post updates which includes actions such as post creation, post deletion, a user liking a post etc.,
