@@ -27,3 +27,8 @@ We are planning to create a Web-based application called Study Buddy where stude
 ### [Project Rubric](https://github.com/shettyneethi/studyBuddy/wiki/Project-Rubric)
 
 ### [Production link](https://studybuddy-5828.appspot.com/)
+
+### [Slides](https://docs.google.com/presentation/d/1x8-ByKdAkfD1wp9vi76kZb2o6PR_R8MYqcw2ZY6xvb0/edit?usp=sharing)
+
+### [Demo](https://cuboulder.zoom.us/rec/share/-8hpc7H-2lpOWp3myGzeapAZQJ_5eaa823RK_qFenkZWmHS3KVe1iyJlM4UTNWGT?startTime=1588198878000) 
+- Password: **4O@26&02**
