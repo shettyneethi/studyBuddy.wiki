@@ -11,7 +11,7 @@ We will use the term “Study Buddy” to represent any peer, which the student/
 
 #### How are you deploying your system?
 
-We are deploying our application on Google App Engine. NodeJS and Flask are deployed as two different services. MongoDB Atlas gives us access to a cluster through a service directly. Hence, we did not deploy it manually on App Engine.
+CI/CD pipeline: Our master branch is connected with the Jenkins pipeline where all the tests are run. On successful build, the application will be automatically deployed on Google App Engine. NodeJS and Flask are deployed as two different services. MongoDB Atlas gives us access to a cluster through a service directly. Hence, we did not deploy it manually on App Engine.
 
 #### What design decisions have you made?
 
