@@ -9,16 +9,7 @@ We will use the term “Study Buddy” to represent any peer, which the student/
 
 #### What technologies are you using?
 
-- Project planning: Pivotal tracker
-- Testing tools: unittest, pytest
-- Front-End framework:  React on Node.js
-- Backend framework: Flask
-- Data persistence: MongoDB
-- Messaging: Kafka
-- Production: Google App Engine
-- Continuous Integration: Jenkins
-- Continuous delivery: Jenkins
-
+[Tech Stack](https://github.com/shettyneethi/studyBuddy/wiki/Tech-Stack)
 
 #### How are you deploying your system?
 
@@ -36,23 +27,16 @@ A user can sign up and sign in to the application. When a user finishes signing 
 
 #### What processes are you using to coordinate your team?
 
-There are main processes we are using for coordination between the team-
-1. Daily updates/error handling on group chat
-2. Weekly project meetings
-3. Pair programming for certain demanding stories
+- Project methodology: Agile development
+  - (6 sprints, 1 week per sprint) 
+  - Demo at the end of every sprint
+- Project planning tool: Pivotal tracker
+- Communication: Zoom meeting for every iteration and Visual Studio Code for pair programming
+
 
 #### How is work distributed across the team? Who is doing what for each iteration?
 
-Work is usually distributed during the start of each iteration using consensus. The stories are divided irrespective of front-end/backend division so that everyone can have their fair share of experience on each side of the development. 
+Work distribution can be found [here](https://github.com/shettyneethi/studyBuddy/wiki/Work-Distribution) <br/>
 
-#### Updates since previous iterations:
-- Added more features to the home pages
-  - Add posts to homepage (Having issues with EventStream on Google AppEngine, currently debugging this)
-  - Login functionality is working (Integrating into app)
-  - User Profile page is retrieving from backend (Working on CUD now) 
- 
-#### Next iteration:
-  - Design
-  - Focus on integration
-  - Fix integration issues
+Planning for the project can be found [here](https://github.com/shettyneethi/studyBuddy/wiki/Iteration-Planning)
 
