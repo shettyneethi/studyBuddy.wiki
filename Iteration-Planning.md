@@ -38,6 +38,16 @@ Stories Completed - 5 stories
 
 [![Iteration 5 - Burndown Chart](https://i.postimg.cc/B6C7bw6t/Screen-Shot-2020-05-05-at-10-41-01-PM.png)](https://postimg.cc/vgctSh5d)
 
+#### Iteration 6
+
+Planned Velocity - 9 points
+
+Actual Velocity - 9 points
+
+Stories Completed - 10 stories
+
+[![Iteration 6 - Burndown Chart](https://i.postimg.cc/C1MHPMhL/Screen-Shot-2020-05-05-at-10-49-21-PM.png)](https://postimg.cc/hJwdhBQH)
+
 
 #### Number of estimated iterations to complete the project
 
