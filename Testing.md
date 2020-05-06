@@ -40,7 +40,46 @@ Build is successful if all the tests are passed in Jenkins. To get access to Jen
 
 ### Integration tests:
 
+16. Test /requests/create API - successful post creation
+a. Tested if this API endpoint successfully pushes to Kafka, MongoDB and returns response data with status code 200 for valid post data
+b. Token mismatch - Tested if this API endpoint returns response data with status code 422 when the logged in user's JWT token is different from that of this request's header
+c. No header - Tested if this API endpoint returns response data with status code 401 when there is no header in this request
+
+17. Test /requests/create API - failed post creation 
+a. Tested if this API endpoint returns response data with status code 404 for invalid post data
+b. Token mismatch - Tested if this API endpoint returns response data with status code 422 when the logged in user's JWT token is different from that of this request's header
+c. No header - Tested if this API endpoint returns response data with status code 401 when there is no header in this request
+
+18. Test /suggest API
+
+a. Tested if this API endpoint is accessible and returns expected data
+b. Token mismatch - Tested if this API endpoint returns response data with status code 422 when the logged in user's JWT token is different from that of this request's header
+c. No header - Tested if this API endpoint returns response data with status code 401 when there is no header in this request
+
+19. Test /requests/update API 
+
+a. Valid Data - Tested if this API endpoint successfully pushes to Kafka, MongoDB and returns response data with status code 200
+b. InValid Data - Tested if this API endpoint does not push invalid data to Kafka, MongoDB and returns response data with status code 200
+
+20. Test /requests/delete API
+
+a. Valid Data - Tested if this API endpoint successfully pushes to Kafka, MongoDB and returns response data with status code 200
+b. InValid Data - Tested if this API endpoint does not push invalid data to Kafka, MongoDB and returns response data with status code 200
+
+21. Test /api/userDetails API - Tested if this API endpoint successfully retrieves posts data from mongo
+
+##### Front End Tests
+
+13. Tested if the Homepage Component is populated by the set of posts which are fetched from an API 
+
+14. Tested if the posts in HomePage Component are being rendered as expected using snapshot testing
+
+15. Tested the toggling functionality of the request modal in HomePage Component
+
+
 ### Acceptance tests:
+
+These tests are automated using puppeteer
 
 16. Tested if the HomePage renders with the expected data from backend when the login is successful
 
