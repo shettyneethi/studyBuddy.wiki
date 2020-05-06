@@ -4,6 +4,8 @@ Build is successful if all the tests are passed in Jenkins. To get access to Jen
 
 #### Tests passed:
 
+##### Backend Tests
+
 1. Test /posts API - Tested if this API endpoint is accessible and returns expected data
 
 2. Test insert post into Mongo - We mocked pymongo’s MongoClient insert_one method and tested  “post” data  insertion into MongoDB
@@ -28,9 +30,17 @@ Build is successful if all the tests are passed in Jenkins. To get access to Jen
 
 12. Test /api/profile - successful profile return - Tested if this API endpoint returns response data with status code 200 for a successful profile return
 
-13. Test state property of "HomePage" which holds posts - Mocked fetch request
+##### Front End Tests
 
-14. Test if HomePage renders posts -
+13. Tested if the Homepage Component is populated by the set of posts which are fetched from an API 
+
+14. Tested if the posts in HomePage Component are being rendered as expected using snapshot testing
+
+15. Tested the toggling functionality of the request modal in HomePage Component
+
+ 
+
+
 
 15. Test request modal's toggle functionality - 
 
