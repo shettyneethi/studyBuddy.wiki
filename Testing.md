@@ -38,6 +38,18 @@ Build is successful if all the tests are passed in Jenkins. To get access to Jen
 
 15. Tested the toggling functionality of the request modal in HomePage Component
 
+### Integration tests:
+
+### Acceptance tests:
+
+16. Tested if the HomePage renders with the expected data from backend when the login is successful
+
+17. Tested if an alert is popped up when the login is unsuccessful
+
+18. Tested if the HomePage renders with the expected data from backend when the signup is successful
+
+19. Tested if an alert is popped up when signup is unsuccessful
+
 Charts as of April 7, 2020
 
 ![Imgur](https://i.imgur.com/Ut56FTw.png)
@@ -45,7 +57,4 @@ Charts as of April 7, 2020
 ![Imgur](https://i.imgur.com/GV0PX3c.png)
 
 
-### Integration tests:
-
-### Acceptance tests:
 
