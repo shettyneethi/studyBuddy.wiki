@@ -21,7 +21,7 @@ The design decisions that we made for this project can be found [here](https://g
 
 #### Architecture Diagram:
 
-[Study Buddy Architecture](https://www.lucidchart.com/invitations/accept/e678268b-2e39-4ab2-a3ad-f118af280726)
+[![Study-buddy-architecture.png](https://i.postimg.cc/9QtY61gz/Study-buddy-architecture.png)](https://postimg.cc/v4Tn97sd)
 
 #### What processes are you using to coordinate your team?
 
