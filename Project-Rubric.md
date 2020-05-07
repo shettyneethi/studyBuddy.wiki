@@ -75,6 +75,7 @@ More on Integration tests on our [testing page](https://github.com/shettyneethi/
 We mocked data, Kafka, MongoDB connection, and APIs using **Mock, patch** of **unittest** and **fetchMock** of **fetch-mock**. More about implementation [here](https://github.com/shettyneethi/studyBuddy/blob/master/python-app/test/test_main.py) and [here](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/__tests__/search.test.js) 
 
 ## Production monitoring 
+[Monitoring using Google Monitoring and Prometheus](https://github.com/shettyneethi/studyBuddy/wiki/Monitoring)
 
 ## Acceptance tests
 Implemented end to end testing of App. These tests are automated using [puppeteer](https://jestjs.io/docs/en/puppeteer) in React. By automating user actions tested for successful and failed login, successful and failed signup, successful logout.  <br>
