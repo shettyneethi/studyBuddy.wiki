@@ -1,11 +1,11 @@
 ## Web application: basic form, reporting 
-Study buddy(User) can create, update, delete, search posts, and also contact study buddies who show interested on their posts via mail using our React App. React App implementation is at [Web](https://github.com/shettyneethi/studyBuddy/tree/master/Web) and Flask App implementation is at [python-app](https://github.com/shettyneethi/studyBuddy/tree/master/python-app)
+Study buddy(User) can create, update, delete, search posts, and also contact study buddies who show interested in their posts via mail using our React App. React App implementation is at [Web](https://github.com/shettyneethi/studyBuddy/tree/master/Web) and Flask App implementation is at [python-app](https://github.com/shettyneethi/studyBuddy/tree/master/python-app)
 
 ## Data Collection 
-Users' skills(Python, Java, etc), courses(CSCI 5828, CSCI 2824, etc), and departments(Computer Science, etc) are collected when they signup to our App using [UserEdit](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/UserEdit.js) page. Posts data is also collected which is used for manipulating posts on the [homepage](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/homepage.jsx) and [MyRequests](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/myRequests.jsx) page and also for Data Analysis. 
+Users' skills(Python, Java, etc), courses(CSCI 5828, CSCI 2824, etc), and departments(Computer Science, etc) are collected when they signup to our App using [UserEdit](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/UserEdit.js) page. The Posts data is also collected which is used for manipulating posts on the [homepage](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/homepage.jsx) and [MyRequests](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/myRequests.jsx) page and also for Data Analysis. 
 
 ## Data Analyzer
-A post analyzer analyzes the post feed. A scheduler runs this task on the background every 10 sec. With this analyzer, a user can estimate the kind of skills his collaborators might have, given the buddy request skill on the post. It gives a statistical view of the frequency of the skills of the previous collaborators through a pie chart. 
+A post analyzer analyzes the post feed. A scheduler runs this task on the background every 10 sec. With this analyzer, a user can estimate the kind of skills his collaborators might have, given the buddy request skill on the post. It gives a statistical view of the frequency of the skills of the previous collaborators through a pie chart. <br>
 [Posts Analyzer - Backend](https://github.com/shettyneethi/studyBuddy/blob/master/python-app/post_analyzer.py)<br>
 [Popular skills of Collaborators for a Selected Skill - Frontend](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/collaborators.jsx)
 
@@ -82,7 +82,7 @@ Implementation details: <br>[e2e.test.js](https://github.com/shettyneethi/studyB
 More on Acceptance tests on our [testing page](https://github.com/shettyneethi/studyBuddy/wiki/Testing)
 
 ## Event Collaboration messaging 
-Kafka is used for Event Collaboration messaging. Any post which is created, deleted, or updated is sent to Kafka. When a new message is sent over Kafka's topic, Kafka Consumer sends data to the React App using Event stream. React App listens to Kafka Consumer(Server sent Events) using EventSource. Posts are updated in real-time on our App. <br>
+Kafka is used for Event Collaboration messaging. Any post which is created, deleted, or updated is sent to Kafka. When a new message is sent over Kafka's topic, Kafka Consumer sends data to the React App using the Event stream. React App listens to Kafka Consumer(Server sent Events) using EventSource. Posts are updated in real-time on our App. <br>
 Implementation details: <br> 
 [Kafka](https://github.com/shettyneethi/studyBuddy/tree/master/python-app/utility) <br>
 [Event Souce in React](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/homepage.jsx)<br>
