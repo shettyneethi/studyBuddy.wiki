@@ -5,6 +5,7 @@ Study buddy(User) can create, update, delete, search posts, and also contact stu
 Users' skills(Python, Java, etc), courses(CSCI 5828, CSCI 2824, etc), and departments(Computer Science, etc) are collected when they signup to our App using [UserEdit](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/UserEdit.js) page. Posts data is also collected which is used for manipulating posts on the [homepage](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/homepage.jsx) and [MyRequests](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/myRequests.jsx) page and also for Data Analysis. 
 
 ## Data Analyzer
+A post analyzer analyzes the post feed. A scheduler runs this task on the background every 10 sec. With this analyzer, a user can estimate the kind of skills his collaborators might have, given the buddy request skill on the post. It gives a statistical view of the frequency of the skills of the previous collaborators through a pie chart. 
 [Posts Analyzer - Backend](https://github.com/shettyneethi/studyBuddy/blob/master/python-app/post_analyzer.py)<br>
 [Popular skills of Collaborators for a Selected Skill - Frontend](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/collaborators.jsx)
 
