@@ -27,7 +27,7 @@ MongoDB Atlas is used for Data Persistence because our posts won't confine to a 
  
 
 ## Rest Collaboration internal or API endpoint
-Implemented Rest APIs for login, signup, posts and profiles creation, deletion, and updation. 
+Implemented Rest APIs for login, signup, posts and profiles creation, deletion, and updation. <br>
 API endpoints for Login and Signup, data stored to Mongo(Flask App): <br>
 
 **/api/login** -  Login to app <br>
@@ -73,8 +73,6 @@ More on Integration tests on our [testing page](https://github.com/shettyneethi/
 ## Using mock objects or test doubles 
 We mocked data, Kafka, MongoDB connection, and APIs using **Mock, patch** of **unittest** and **fetchMock** of **fetch-mock**. More about implementation [here](https://github.com/shettyneethi/studyBuddy/blob/master/python-app/test/test_main.py) and [here](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/__tests__/search.test.js) 
 
-## Continuous Integration 
-
 ## Production monitoring 
 
 ## Acceptance tests
@@ -88,4 +86,5 @@ Implementation details: <br>
 [Kafka](https://github.com/shettyneethi/studyBuddy/tree/master/python-app/utility) <br>
 [Event Souce in React](https://github.com/shettyneethi/studyBuddy/blob/master/Web/src/homepage.jsx)<br>
 
-## Continuous Delivery
+## Continuous Integration/Continuous Delivery
+Linked our Git repo to Jenkins hosted on Google Compute Engine. Jenkins pipeline is triggered for every commit on the master branch of our Git repo. The build is successful when all tests are passed. Upon a successful build, the application will be automatically deployed on Google App Engine. NodeJS and Flask are deployed as two different services. More on our Jenkins pipelines at [CI/CD](https://github.com/shettyneethi/studyBuddy/wiki/CI--CD) 
