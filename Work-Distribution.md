@@ -9,3 +9,5 @@ Work is distributed based on the features in our app:
 * **Create posts, interests, handle news feed updates** - Reshma Morampudi and Bhavani Rishitha Ravipati <br> 
 
 Testing for each feature is also handled by the one who developed it. 
+
+Detailed work distribution on [Pivotal tracker](https://www.pivotaltracker.com/n/projects/2437026)
