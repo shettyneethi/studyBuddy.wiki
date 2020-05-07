@@ -63,7 +63,7 @@ Implementation of Rest APIs:<br>
 [Login and Signup](https://github.com/shettyneethi/studyBuddy/blob/master/python-app/main.py) <br>
 
 ## Production environment
- 
+We deployed our [React App](https://studybuddy-5828.appspot.com/) and 2 Flask Apps for [Posts Analyzer](https://api-analyze-dot-studybuddy-5828.appspot.com/) and [Posts handler](https://api-suggest-dot-studybuddy-5828.appspot.com/) on Google App Engine. We deployed one more Flask app, [Kafka Consumer](https://34.71.199.201:8081/) on Google Compute Engine. For real-time updates of posts on our App, first, [Kafka Consumer]() should be authorized. 
 
 ## Integration tests
 Integration tests for successful and failed post creation, deletion, and updation. The failed scenario has incorrect data and unauthorized access for the resources. <br>
