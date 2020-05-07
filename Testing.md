@@ -82,7 +82,12 @@ These tests are automated using puppeteer
 
 25. Tested if an alert is popped up when signup is unsuccessful
 
-Charts as of April 7, 2020
+## Charts as of May 6, 2020 
+- Added more tests for API and UI
+![](https://i.imgur.com/rlO9bmh.png)
+![](https://i.imgur.com/UaseYtt.png)
+
+## Charts as of April 7, 2020
 
 ![Imgur](https://i.imgur.com/Ut56FTw.png)
 ![Imgur](https://i.imgur.com/GV0PX3c.png)
